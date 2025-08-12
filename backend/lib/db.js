@@ -2,7 +2,7 @@ import mongoose from "mongoose"
 
 export const connectDb = async () => {
     try {
-        const chatDbUrl = process.env.MONGODB_URL + "chatAppDB"; // 👈 use separate DB
+        const chatDbUrl = process.env.MONGODB_URL + "chatAppDB"; 
         await mongoose.connect(chatDbUrl, {
             useNewUrlParser: true,
             useUnifiedTopology: true,
